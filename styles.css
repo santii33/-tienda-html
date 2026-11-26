@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f5f1ec;
+  color: #2c1e16;
+}
+
+.header, .footer {
+  background: #3b2314;
+  color: #fff;
+  display: flex;
+  padding: 15px 20px;
+}
+
+.header {
+  align-items: center;
+  gap: 15px;
+}
+
+.header input {
+  flex: 1;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.cuerpo {
+  display: flex;
+  flex: 1;
+}
+
+.aside {
+  width: 220px;
+  background: #ede3d8;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 12px;
+}
+
+.card {
+  width: 250px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.img {
+  height: 85px;
+  background: #8b6752;
+}
+
+.card span {
+  margin-top: auto;
+  font-weight: bold;
+}
+
+button {
+  background: #3b2314;
+  color: #fff;
+  border: none;
+  padding: 7px;
+  cursor: pointer;
+}
+
+.dia {
+  order: -1;
+  background: #fff7e6;
+  border-color: #c58b2b;
+}
+
+.fila-dia {
+  display: flex;
+  align-items: center;
+}
+
+.fila-dia small {
+  margin-left: auto;
+  background: #f3d59b;
+  color: #4a2d08;
+  padding: 2px 6px;
+}
+
+.footer section {
+  flex: 1;
+}
